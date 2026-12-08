@@ -67,3 +67,5 @@ group :test do
 end
 
 gem "devise"
+
+gem "jsbundling-rails", "~> 1.3"
