@@ -1,0 +1,25 @@
+<div class="group-page">
+
+  <div class="group-card">
+
+    <h1>🎉 ペアを作成しました</h1>
+
+    <p class="group-description">
+      以下の招待コードを相手に共有してください。
+    </p>
+
+    <div class="invite-code-box">
+      <%= @group.invite_code %>
+    </div>
+
+    <div class="group-note">
+      LINEやDiscordなどで相手に共有してください
+    </div>
+
+    <%= link_to "ダッシュボードへ",
+                dashboard_path,
+                class: "dashboard-button" %>
+
+  </div>
+
+</div>

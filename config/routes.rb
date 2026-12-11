@@ -14,5 +14,5 @@ Rails.application.routes.draw do
 
   get "dashboard", to: "dashboards#index"
 
-  resources :groups, only: [:new, :create]
+  resources :groups, only: [:new, :create, :show]
 end

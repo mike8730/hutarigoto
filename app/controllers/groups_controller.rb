@@ -1,6 +1,7 @@
 class GroupsController < ApplicationController
   before_action :authenticate_user!
-  before_action :redirect_if_group_exists
+  before_action :redirect_if_group_exists, only: [:new, :create]
+  
   def new
   end
 
@@ -18,6 +19,10 @@ class GroupsController < ApplicationController
     else
       render :new, status: :unprocessable_entity
     end
+  end
+
+  def show
+    @group = current_user.groups.first
   end
 
   private
