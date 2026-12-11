@@ -44,46 +44,9 @@
       🗓 共有カレンダー
     </div>
 
-    <div class="calendar">
-
-      <div class="calendar-day">月</div>
-      <div class="calendar-day">火</div>
-      <div class="calendar-day">水</div>
-      <div class="calendar-day">木</div>
-      <div class="calendar-day">金</div>
-      <div class="calendar-day">土</div>
-      <div class="calendar-day">日</div>
-
-      <% (1..31).each do |day| %>
-
-        <% css_class =
-          if [14, 21].include?(day)
-            "available"
-          elsif day == 24
-            "event"
-          end
-        %>
-
-        <div class="calendar-date <%= css_class %>">
-          <%= day %>
-        </div>
-
-      <% end %>
-
-    </div>
-
-    <div class="calendar-legend">
-
-      <span>
-        <span class="legend available-dot"></span>
-        両者空き
-      </span>
-
-      <span>
-        <span class="legend event-dot"></span>
-        予定あり
-      </span>
-
+    <div
+      id="calendar"
+      data-controller="calendar">
     </div>
 
   </section>
