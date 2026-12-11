@@ -1,0 +1,23 @@
+<div class="group-page">
+
+  <div class="group-card">
+
+    <h1>💙 ペアを作成する</h1>
+
+    <p class="group-description">
+      まだペアが作成されていません。<br>
+      グループを作成して招待コードを発行しましょう。
+    </p>
+
+    <%= button_to "ペアを作成する",
+                  groups_path,
+                  method: :post,
+                  class: "group-button" %>
+
+    <div class="group-note">
+      作成後に招待コードが発行されます
+    </div>
+
+  </div>
+
+</div>

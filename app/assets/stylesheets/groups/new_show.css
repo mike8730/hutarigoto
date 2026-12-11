@@ -1,0 +1,102 @@
+.group-page {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 24px;
+
+  background: linear-gradient(
+    135deg,
+    #8ed8ff,
+    #d8f4ff
+  );
+}
+
+.group-card {
+  width: 100%;
+  max-width: 500px;
+
+  background: white;
+
+  padding: 40px 30px;
+
+  border-radius: 28px;
+
+  text-align: center;
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.group-card h1 {
+  color: #3dbdf5;
+
+  margin-bottom: 20px;
+}
+
+.group-description {
+  color: #666;
+
+  line-height: 1.8;
+
+  margin-bottom: 30px;
+}
+
+.group-button,
+.dashboard-button {
+  display: inline-block;
+
+  width: 100%;
+
+  border: none;
+
+  padding: 14px 20px;
+
+  border-radius: 999px;
+
+  background: #53cbff;
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: bold;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.group-button:hover,
+.dashboard-button:hover {
+  background: #39bff6;
+  transform: translateY(-2px);
+}
+
+.invite-code-box {
+  margin: 30px 0;
+
+  padding: 24px;
+
+  border-radius: 16px;
+
+  background: #f4fbff;
+
+  color: #3dbdf5;
+
+  font-size: 2rem;
+  font-weight: bold;
+
+  letter-spacing: 4px;
+}
+
+.group-note {
+  margin-top: 20px;
+
+  color: #888;
+
+  font-size: 0.9rem;
+}
