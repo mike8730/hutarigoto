@@ -1,15 +1,32 @@
-<div class="dashboard-container">
+<div
+  class="dashboard-container"
+  data-controller="sidebar">
+
+  <%= render "sidebar" %>
 
   <section class="welcome-section">
 
-    <h1>
-      こんにちは、
-      <%= current_user.nickname %>さん ☀️
-    </h1>
+    <div class="dashboard-header">
 
-    <p>
-      次のお出かけを計画しましょう
-    </p>
+      <div>
+        <h1>
+          こんにちは、
+          <%= current_user.nickname %>さん ☀️
+        </h1>
+
+        <p>
+          次のお出かけを計画しましょう
+        </p>
+      </div>
+
+      <button
+        type="button"
+        class="hamburger-button"
+        data-action="click->sidebar#toggle">
+        ☰
+      </button>
+
+    </div>
 
   </section>
 
@@ -35,14 +52,6 @@
       "#",
       class: "primary-button"
     %>
-
-    <%= link_to "グループを作成", new_group_path %>
-    <% if current_user.groups.exists? %>
-      <%= link_to "グループを確認", group_path(current_user.groups.first) %>
-    <% end %>
-    <%= link_to "招待コードで参加", new_join_path %>
-    <%= button_to "ログアウト", destroy_user_session_path, method: :delete%>
-    
 
   </section>
 
@@ -87,13 +96,21 @@
 
     <div class="action-grid">
 
-      <%= link_to "＋ 候補追加", "#", class: "action-button" %>
+      <%= link_to "＋ 候補追加",
+                  "#",
+                  class: "action-button" %>
 
-      <%= link_to "📅 予定作成", "#", class: "action-button" %>
+      <%= link_to "📅 予定作成",
+                  "#",
+                  class: "action-button" %>
 
-      <%= link_to "💬 コメント", "#", class: "action-button" %>
+      <%= link_to "💬 コメント",
+                  "#",
+                  class: "action-button" %>
 
-      <%= link_to "📍 候補一覧", "#", class: "action-button" %>
+      <%= link_to "📍 候補一覧",
+                  "#",
+                  class: "action-button" %>
 
     </div>
 

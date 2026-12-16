@@ -1,0 +1,47 @@
+<div
+  class="sidebar-overlay"
+  data-sidebar-target="overlay">
+
+  <aside class="sidebar">
+
+    <div class="sidebar-header">
+
+      <h2>メニュー</h2>
+
+      <button
+        type="button"
+        class="sidebar-close-button"
+        data-action="click->sidebar#toggle">
+        ×
+      </button>
+
+    </div>
+
+    <div class="sidebar-links">
+
+      <% unless current_user.groups.exists? %>
+        <%= link_to "💙 グループを作成",
+                    new_group_path,
+                    class: "sidebar-link" %>
+      <% end %>
+
+      <% if current_user.groups.exists? %>
+        <%= link_to "👥 グループを確認",
+                    group_path(current_user.groups.first),
+                    class: "sidebar-link" %>
+      <% end %>
+
+      <%= link_to "🔑 招待コードで参加",
+                  new_join_path,
+                  class: "sidebar-link" %>
+
+      <%= button_to "🚪 ログアウト",
+                    destroy_user_session_path,
+                    method: :delete,
+                    class: "sidebar-logout-button" %>
+
+    </div>
+
+  </aside>
+
+</div>
