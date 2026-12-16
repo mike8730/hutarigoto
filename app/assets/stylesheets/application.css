@@ -13,3 +13,20 @@
  *= require_tree .
  *= require_self
  */
+
+.flash-messages {
+  position: fixed;
+  top: 1rem;
+  left: 50%;
+  z-index: 1000;
+  width: min(90%, 32rem);
+  transform: translateX(-50%);
+}
+
+.flash-message {
+  margin: 0 0 0.75rem;
+  padding: 14px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
