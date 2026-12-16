@@ -1,0 +1,32 @@
+<div class="join-page">
+
+  <div class="join-card">
+
+    <h1>💙 ペアに参加する</h1>
+
+    <p class="join-description">
+      パートナーから共有された<br>
+      招待コードを入力してください。
+    </p>
+
+    <%= form_with url: joins_path,
+                  scope: :join,
+                  local: true,
+                  class: "join-form" do |f| %>
+
+      <div class="form-group">
+        <%= f.label :invite_code, "招待コード" %>
+
+        <%= f.text_field :invite_code,
+                         placeholder: "例：AB12CD34",
+                         class: "invite-code-input" %>
+      </div>
+
+      <%= f.submit "参加する",
+                   class: "join-button" %>
+
+    <% end %>
+
+  </div>
+
+</div>
