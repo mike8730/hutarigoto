@@ -16,5 +16,5 @@ Rails.application.routes.draw do
 
   resources :groups, only: [:new, :create, :show]
 
-  resources :group_joins, only: [:new, :create]
+  resources :joins, only: [:new, :create]
 end

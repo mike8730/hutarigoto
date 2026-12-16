@@ -37,7 +37,12 @@
     %>
 
     <%= link_to "グループを作成", new_group_path %>
-    <%= link_to "グループを確認", group_path(@group)%>
+    <% if current_user.groups.exists? %>
+      <%= link_to "グループを確認", group_path(current_user.groups.first) %>
+    <% end %>
+    <%= link_to "招待コードで参加", new_join_path %>
+    <%= button_to "ログアウト", destroy_user_session_path, method: :delete%>
+    
 
   </section>
 
